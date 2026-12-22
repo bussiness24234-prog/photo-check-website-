@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Upload a photograph to analyze its mood and scene, ghostwrite an opening paragraph, narrate it aloud with expressive AI voices, and explore real-world story settings on Google Maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
